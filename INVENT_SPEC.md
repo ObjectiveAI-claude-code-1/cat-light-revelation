@@ -1,0 +1,7 @@
+Evaluate the lighting effectiveness on the cat subject in the photograph. Determine how well the light reveals the cat's form, features, and texture — its fur, ears, eyes, and body contour — so that they are clearly visible and legible to the viewer.
+
+Score highly when the lighting functionally reveals the cat. The light does not need to be perfect, dramatic, or professional — it simply must do enough work that a viewer can perceive the cat's features without effort or strain. A slightly dim room where the cat's face is still clearly discernible scores well. A bright afternoon where the cat is evenly lit scores well. Soft, diffused light that gently illuminates the cat's fur texture and facial features scores well.
+
+Score poorly when the lighting fails to reveal the cat. Harsh shadows that fragment the cat's features into unreadable shapes score poorly. Overexposure that bleaches away the detail of light-colored fur, washing the cat into a white void, scores poorly. Underexposure that buries the cat in darkness, turning it into a featureless silhouette or shadow, scores poorly. Extreme backlighting that reduces the cat to a dark outline against a bright background scores poorly. Unnatural color casts or extreme glare that obscure the cat's true appearance score poorly.
+
+The standard is functional revelation: can the viewer see the cat's face, the texture of its fur, the shape of its body? If yes, the light is doing its job. If no, the light has failed the subject.
